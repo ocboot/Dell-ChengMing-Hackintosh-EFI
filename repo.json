@@ -1,0 +1,29 @@
+{
+  "repo": "Dell-ChengMing-Hackintosh-EFI",
+  "org": "ocboot",
+  "platform": "Intel",
+  "device_type": "Desktop",
+  "display_name": "Dell ChengMing",
+  "description": "OpenCore 1.0.8 Hackintosh EFI configurations for Dell ChengMing (1 models) — https://ocboot.com",
+  "topics": [
+    "hackintosh",
+    "opencore",
+    "opencore-efi",
+    "efi",
+    "macos",
+    "ocboot",
+    "desktop",
+    "intel",
+    "dell",
+    "chengming"
+  ],
+  "models": [
+    {
+      "rel": "台式机/Intel/Dell/ChengMing/ChengMing 3991",
+      "slug": "dell-chengming-3991-efi",
+      "title_en": "Dell ChengMing 3991",
+      "folder": "Dell-ChengMing-3991",
+      "version": "1.0.8"
+    }
+  ]
+}
