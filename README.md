@@ -17,7 +17,7 @@
 
 ## Supported Models
 
-- **Dell ChengMing 3991** — [EFI Download](https://github.com/ocboot/Dell-ChengMing-Hackintosh-EFI/releases/download/latest/Dell-ChengMing-3991-EFI.7z) · [Details](https://ocboot.com/dell-chengming-3991-efi/)
+- **Dell ChengMing 3991** — [EFI Download](https://github.com/ocboot/Dell-ChengMing-Hackintosh-EFI/releases/download/latest/Dell-ChengMing-3991-EFI.7z) · [Details](https://ocboot.com/dell-chengming-3991-hackintosh-efi/)
 
 ## Installation Guide
 
