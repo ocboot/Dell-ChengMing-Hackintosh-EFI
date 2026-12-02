@@ -4,7 +4,7 @@
   "platform": "Intel",
   "device_type": "Desktop",
   "display_name": "Dell ChengMing",
-  "description": "OpenCore 1.0.8 Hackintosh EFI configurations for Dell ChengMing (1 models) — https://ocboot.com",
+  "description": "OpenCore EFI configurations for Dell ChengMing Hackintosh.",
   "topics": [
     "hackintosh",
     "opencore",
